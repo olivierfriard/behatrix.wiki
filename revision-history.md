@@ -1,5 +1,7 @@
 **2018-10-30 v. 0.0.4**
 
+* added personalization of the behavior separator.
+
 * added "exclude behavior repetition" option
 
 * added diagram live visualization
