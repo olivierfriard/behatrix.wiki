@@ -1,4 +1,4 @@
-**2018-10-30 v. 0.0.4**
+**2018-10-30 v. 0.4.0**
 
 * added personalization of the behavior separator.
 
