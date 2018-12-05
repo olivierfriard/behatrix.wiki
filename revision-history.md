@@ -1,3 +1,13 @@
+**2018-12-05 v. 0.4.4**
+
+* Added automatic saving of the dot program path (configuration file: .behatrix in the home directory)
+
+* Added autodetection of pipe (|) character when used to separate the behaviors
+
+* Fixed various bugs
+
+
+
 **2018-10-30 v. 0.4.0**
 
 * added personalization of the behavior separator.
