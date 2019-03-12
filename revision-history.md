@@ -1,3 +1,7 @@
+**2019-03-01 v. 0.5**
+
+* Added option for excluding behaviors repetitions from analysis
+
 **2018-12-05 v. 0.4.4**
 
 * Added automatic saving of the dot program path (configuration file: .behatrix in the home directory)
