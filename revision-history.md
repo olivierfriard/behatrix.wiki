@@ -1,6 +1,10 @@
-**2019-06-13 v. 0.7.0**
+**2019-06-13 v. 0.7**
 
 * added the n-gram statistics for n in {2, 3}
+
+**2019-04-10 v. 0.6**
+
+* Added Levenshtein distances and Needleman-Wunsch identities between behavioral sequences
 
 
 **2019-03-01 v. 0.5**
