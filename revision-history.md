@@ -1,3 +1,8 @@
+**2019-06-13 v. 0.7.0**
+
+* added the n-gram statistics for n in {2, 3}
+
+
 **2019-03-01 v. 0.5**
 
 * Added option for excluding behaviors repetitions from analysis
