@@ -1,3 +1,20 @@
+**2019-10-31 v. 0.9.2 NOT RELEASED YET**
+
+* Fixed bug in permutations test (p values can be > 1)
+
+
+**2019-10-29 v. 0.9.1**
+
+* Added multiprocessing support for permutations test under Microsoft-Windows
+
+* Permutations test does not freeze the program anymore.
+
+**2019-10-01 v. 0.8**
+
+* Added possibility to use the viz.js javascript (included in executable packages) to produce the flow diagram (instead of the dot program from the GraphViz package)
+
+See https://github.com/mdaines/viz.js for details
+
 **2019-06-13 v. 0.7**
 
 * added the n-gram statistics for n in {2, 3}
