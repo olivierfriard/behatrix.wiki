@@ -1,4 +1,6 @@
-**2019-10-31 v. 0.9.2 NOT RELEASED YET**
+
+
+**2019-10-31 v. 0.9.2**
 
 * Fixed bug in permutations test (p values can be > 1)
 
