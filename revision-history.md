@@ -1,3 +1,6 @@
+**next version**
+
+* fixed bug in n-grams frequencies
 
 
 **2019-10-31 v. 0.9.2**
