@@ -1,6 +1,9 @@
-**next version**
+**2022-02-10 v. 0.9.15**
 
 * fixed bug in n-grams frequencies
+
+* fixed bug in significativity plot
+
 
 
 **2019-10-31 v. 0.9.2**
