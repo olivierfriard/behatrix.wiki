@@ -1,3 +1,10 @@
+**2022-05-23 v. 0.9.16**
+
+* redesigned interface
+
+* some improvements
+
+
 **2022-02-10 v. 0.9.15**
 
 * fixed bug in n-grams frequencies
