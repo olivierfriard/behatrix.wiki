@@ -1,3 +1,7 @@
+**2022-11-11 v. 0.9.19**
+
+* fixed bug with long sequences under Microsoft-Windows
+
 **2022-05-23 v. 0.9.16**
 
 * redesigned interface
