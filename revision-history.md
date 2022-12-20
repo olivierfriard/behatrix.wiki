@@ -1,3 +1,7 @@
+**2022-12-20 v. 0.9.21**
+
+* improved selection of dot program from GraphViz
+
 **2022-11-11 v. 0.9.19**
 
 * fixed bug with long sequences under Microsoft-Windows
