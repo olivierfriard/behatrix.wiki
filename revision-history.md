@@ -1,3 +1,11 @@
+**2022-12-22 v. 0.9.22**
+
+* fixed bug in transition cut-off
+
+* fixed bug in **Save GV script** function
+
+* added selection of GraphViz engine between **dot**, **circo** and **fdp** (see flow diagram tab)
+
 **2022-12-20 v. 0.9.21**
 
 * improved selection of dot program from GraphViz
