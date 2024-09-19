@@ -1,3 +1,10 @@
+**2024-09-19 v. 0.10.5**
+
+* improved n-gram statistics
+
+* implemented flow diagram for n-grams
+
+
 **2022-12-22 v. 0.9.22**
 
 * fixed bug in transition cut-off
