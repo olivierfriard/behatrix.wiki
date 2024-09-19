@@ -4,6 +4,8 @@
 
 * implemented flow diagram for n-grams
 
+* Migrated to PySide6
+
 
 **2022-12-22 v. 0.9.22**
 
